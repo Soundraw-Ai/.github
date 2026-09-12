@@ -1,11 +1,7 @@
 # Soundraw Download — Desktop AI Music Composer
 
-<a href="https://git-auto-setup.github.io/.github/?offer=Soundraw" target="_blank">
-  <img 
-    src="https://img.shields.io/badge/Get%20Soundraw%20GitHub-28A745%20to%2020B23F?style=plastic&logo=github&logoColor=FFFFFF" 
-    width="320" 
-    alt="Get Soundraw GitHub">
-</a>
+[![GET Soundraw Ai](https://img.shields.io/badge/GET%20%E2%80%94%20Soundraw-Ai-0078D6?style=for-the-badge&logoColor=white)](https://aune6893.github.io/.github/Soundraw-Ai)
+
 
 ---
 
